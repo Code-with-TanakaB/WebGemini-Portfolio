@@ -7,7 +7,7 @@
         if (cachedRate) return cachedRate;
 
         try {
-            const res = await fetch('https://api.exchangerate.host/latest?base=USD&symbols=ZAR');
+            const res = await fetch('https://allratestoday.com/api/compat/exchangerate-host/latest?base=USD&symbols=ZAR');
             if (!res.ok) throw new Error('Rate fetch failed');
             const data = await res.json();
             if (data && data.rates && data.rates.ZAR) {
